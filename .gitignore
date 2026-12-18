@@ -1,0 +1,17 @@
+# Course and team documents (contain personal data / course material)
+InfoVis_G2.pdf
+2026W Group Assignment 3.docx
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editors
+.vscode/
+.idea/
